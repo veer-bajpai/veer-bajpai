@@ -60,3 +60,8 @@ Answers questions from your own documents. *It runs on your computer, so your fi
 - AIR 104, National Talent Search Examination (NTSE)
 
 </details>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/veer-bajpai/veer-bajpai/output/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/veer-bajpai/veer-bajpai/output/github-contribution-grid-snake.svg" width="100%" alt="Snake moving across my GitHub contribution graph">
+</picture>
