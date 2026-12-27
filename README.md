@@ -1,72 +1,46 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090C10,100:1A2A33&height=210&section=header&text=VEER%20BAJPAI&fontSize=58&fontColor=67E8F9&animation=fadeIn&fontAlignY=38&desc=DATA%20ENGINEER%20%7C%20DATA%20PIPELINES%20%7C%20AI%20AGENTS&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090C10,100:1A2A33&height=210&section=header&text=VEER%20BAJPAI&fontSize=58&fontColor=67E8F9&animation=fadeIn&fontAlignY=38&desc=DATA%20ENGINEER%20%7C%20ETL%20PIPELINES%20%7C%20DATA%20QUALITY&descAlignY=58&descSize=18" width="100%" alt="Veer Bajpai, Data Engineer"/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/friday-agent.svg">
-  <img src="./assets/friday-agent.svg" width="100%" alt="FRIDAY-inspired animated AI agent interface"/>
-</picture>
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=67E8F9&center=true&vCenter=true&width=760&lines=Python+ETL+and+data+quality+pipelines;FastAPI+auth%2C+REST+APIs%2C+JWT+and+RBAC;523-test+Pytest+validation+suite;Local-first+RAG+with+Ollama+and+Pydantic" alt="Typing SVG"/>
+<a href="https://www.linkedin.com/in/veer-bajpai/">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=67E8F9&center=true&vCenter=true&width=760&lines=Python+ETL+and+data+quality+pipelines;10%2C000%2B+locations+across+15%2B+countries;Dataset+time+cut+by+about+80%25;Python%2C+SQL%2C+PostgreSQL%2C+Pandas%2C+Docker" alt="Python ETL and data quality pipelines"/>
 </a>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Veer_Bajpai-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/veer-bajpai/)
 [![Email](https://img.shields.io/badge/Email-bajpai.veer01%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bajpai.veer01@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-veer--bajpai-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/veer-bajpai)
-
-![Profile Views](https://komarev.com/ghpvc/?username=veer-bajpai&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS)
 
 </div>
 
 ## `01 // ABOUT`
 
-Data Engineer building Python data pipelines, REST APIs, and AI agents. At **BisViews**, I run a Python ETL and web scraping pipeline that ingests multi-source data, then cleans, deduplicates, validates, and geocodes it. At **Micro1 Inc.**, I built a FastAPI authentication service and a 523-test Pytest suite.
+I'm a Data Engineer Intern at **BisViews**. I build the Python pipelines that collect, clean and check data before anyone reports on it.
 
-Strong in **Python, SQL, data modeling, Git, Docker, CI/CD, and testing**. I use LLM APIs and AI tools such as Claude, Cursor, Gemini, and Copilot daily, with Slack-based remote collaboration.
+My pipeline turns raw franchise listings into validated location datasets: **10,000+ locations, 1,000+ brands and 15+ countries**. It cut the time to produce a dataset by about 80% compared with doing it by hand, and fewer errors come back from QA.
 
 ```text
-LOCATION  Chandigarh, India / Remote
-FOCUS     Data engineering  |  Backend systems  |  Applied AI
-STATUS    Open to Data Engineering roles
+LOCATION  Kanpur, India / Remote
+FOCUS     ETL pipelines  |  Data ingestion  |  Data transformation  |  Data quality
+STATUS    Open to Data Engineer roles, remote or relocation
 ```
 
 ## `02 // TOOLCHAIN`
 
-### Languages & Backend
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,bash,fastapi,postgresql,redis,sqlite,restapi&perline=8" />
-</p>
-
-### Frontend & AI
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,typescript,javascript,react,tailwind&perline=8" />
-</p>
-
-### DevOps, Testing & Collaboration
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,docker,githubactions,linux,aws,gcp,postman,pycharm,vscode&perline=9" />
+  <img src="https://skillicons.dev/icons?i=python,postgresql,mysql,sqlite,redis,fastapi,docker,git,githubactions,linux,cpp&perline=11" alt="Python, PostgreSQL, MySQL, SQLite, Redis, FastAPI, Docker, Git, GitHub Actions, Linux, C++"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
-  <img src="https://img.shields.io/badge/RBAC-0891B2?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square"/>
-  <img src="https://img.shields.io/badge/GitHub_Copilot-8957E5?style=flat-square&logo=githubcopilot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Slack-4A154B?style=flat-square&logo=slack&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black"/>
-  <img src="https://img.shields.io/badge/GDB-5C2D91?style=flat-square"/>
-  <img src="https://img.shieldsields.io/badge/Valgrind-6A5ACD?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Google_Places_API-4285F4?style=flat-square&logo=googlemaps&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square" alt="SQL"/>
+  <img src="https://img.shields.io/badge/Web_Scraping-0891B2?style=flat-square" alt="Web Scraping"/>
+  <img src="https://img.shields.io/badge/Data_Validation-0891B2?style=flat-square" alt="Data Validation"/>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square" alt="Power BI"/>
+  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest"/>
+  <img src="https://img.shields.io/badge/REST_APIs-0891B2?style=flat-square" alt="REST APIs"/>
+  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/>
+  <img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini"/>
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" alt="Render"/>
 </p>
 
 ## `03 // EXPERIENCE`
@@ -74,108 +48,56 @@ STATUS    Open to Data Engineering roles
 ### BisViews · Data Engineer Intern
 `Oct 2026 – Present` · Remote
 
-- Built a Python ETL and web scraping pipeline for franchise data across France, Italy, Brazil, and South Africa.
-- Ingested multi-source records into a 22-field schema with cleaning, deduplication, validation, and geocoding.
-- Deduplicated by brand, website, address, and place ID; validated records against required fields and a category taxonomy.
-- Added Google Places and Nominatim geocoding with confidence scores for manual review.
-- Split output into **Cleaned** and **Flagged** datasets with evidence-backed audit trails and reconciliation.
-- Added Slack webhook alerts, retries, logging, and end-to-end reconciliation for run monitoring.
+- Built a Python scraping and validation pipeline that has produced 10,000+ franchise locations across 1,000+ brands and 15+ countries.
+- Cut the time to produce a dataset by about 80% compared with doing it by hand.
+- Reduced errors found in QA by checking every record against a 22-column standard before review.
+- Map brands to a fixed category list and flag franchise records that can't be verified.
 
-**Stack:** `Python` `Pandas` `Web Scraping` `REST APIs` `Google Places` `Nominatim` `Slack` `Git`
+**Stack:** `Python` `Pandas` `Web Scraping` `Data Validation` `Geospatial Data`
 
-### Micro1 Inc. · Software Engineer Intern
-`Apr 2025 – Sep 2025` · Remote
+### Mercor · Python Expert (Freelance)
+`Oct 2025 – Mar 2026` · Remote
 
-- Developed a production-ready FastAPI authentication and authorization service.
-- Implemented JWT access control, role-based permissions, and REST API validation.
-- Built Pytest suites for REST APIs and PostgreSQL covering **523 test cases**: integration, system, and regression.
-- Shipped through Git branching, pull requests, code review, and Linux-based validation.
+- Wrote Python solutions to technical coding tasks, checking correctness, efficiency and readability.
+- Reviewed AI-generated code, found bugs and logic errors, and gave structured feedback.
+- Scored LLM coding outputs on algorithm accuracy, edge cases and code quality.
 
-**Stack:** `Python` `FastAPI` `REST APIs` `JWT` `PostgreSQL` `SQL` `Pytest` `Postman` `Linux` `Git`
+**Stack:** `Python` `Code Review` `Debugging` `LLM Evaluation`
 
 ## `04 // SELECTED PROJECTS`
 
 | Project | What it does | Tech |
 |---|---|---|
-| **[RepoPilot](https://github.com/veer-bajpai/Repo.Pilot-AI-Code-Agent)** · [Live Demo](https://repo-pilot-ai-code-agent.onrender.com/) | Sandboxed AI code agent that searches, edits, tests, and diffs code with human approval controls. **199/199 tests passed**; rejected edits were blocked safely. | Python, FastAPI, Gemini, BM25, Docker, JavaScript, Claude, Cursor |
-| **[EventForge](https://github.com/veer-bajpai/Event.Forge-Multi-Tenant-Event-Management-Platform)** · [Live Demo](https://eventforge-o7yt.onrender.com/) | Multi-organizer event platform with PostgreSQL data modeling, REST APIs, JWT/RBAC login, and concurrency-safe bookings. Scale-tested at 600 concurrent bookings with zero oversold seats. | Python, FastAPI, PostgreSQL, SQL, Redis, Docker, JWT, RBAC |
-| **FRIDAY** · [GitHub](https://github.com/veer-bajpai) | Local-first RAG workspace with 10 REST endpoints, streaming chat, document ingestion, chunking, embeddings, retrieval, grounded citations, and SQLite persistence. | Python, FastAPI, Pydantic, SQLite, RAG, Ollama, Next.js, TypeScript, Docker, GitHub Actions |
+| **[IntegrateHub](https://github.com/veer-bajpai/Integrate.Hub-AI-Powered-Data-Integration-Platform)** | Collects client data from CSV files, REST APIs and signed webhooks. Flags duplicates, runs scheduled syncs with retries, and tracks data quality with alerts. | Python, FastAPI, SQLite, Docker |
+| **InsightCart** | Retail data pipeline: cleans raw purchase records in Python, stores them in MySQL, answers 10 business questions with SQL, and shows the results in Power BI. | Python, Pandas, SQL, MySQL, Power BI |
+| **[EventForge](https://github.com/veer-bajpai/Event.Forge-Multi-Tenant-Event-Management-Platform)** · [Live](https://eventforge-o7yt.onrender.com/) | Multi-tenant event booking platform. Load-tested with 600 concurrent bookings on a 200-seat event: **0 oversold seats**. | Python, FastAPI, PostgreSQL, Redis, Docker |
+| **[DPI Engine](https://github.com/veer-bajpai/DPI.Engine-Deep-Packet-Inspection-System)** · [Live](https://dpi-engine-demo.onrender.com/) | Multi-threaded packet inspection engine with 90% classification accuracy on 75+ PCAP files. Named Best Final Year Project at Chandigarh University. | C++, Multithreading, Networking |
+| **[RepoPilot](https://github.com/veer-bajpai/Repo.Pilot-AI-Code-Agent)** · [Live](https://repo-pilot-ai-code-agent.onrender.com/) | AI code agent that plans a change, edits files and runs tests, with approval at each step. 199/199 tests passing. | Python, FastAPI, Gemini, Docker |
+| **[FRIDAY](https://github.com/veer-bajpai/FRIDAY-Local-First-AI-Developer-and-Knowledge-Assistant)** | AI assistant that runs on your own computer and answers from your own documents. | Python, FastAPI, Next.js, Ollama, SQLite |
 
 ## `05 // EDUCATION`
 
-**Chandigarh University** · Bachelor of Technology in Computer Science and Engineering
+**Chandigarh University** · Bachelor of Engineering (B.E.), Computer Science Engineering
 
-`Aug 2022 – May 2026` · Punjab, India · **CGPA: 7.5/10** · Dean's top 10%
+`Aug 2022 – May 2026` · Punjab, India · Grade: 7/10
 
-Relevant coursework: Data Structures, Algorithms, Operating Systems, Computer Architecture, and OOP.
-
-## `06 // ACHIEVEMENTS`
-
-- 🏆 **3rd place among 20 teams** at HACKOVERFLOW 5.0, National Institute of Technology Durgapur.
-- 🧩 **783rd of 21,000+** in LeetCode Biweekly Contest 96.
-- 🧩 **557th of 4,000+** in CodeChef Starters 76.
-- 🎓 **AIR 104** in the National Talent Search Examination (NTSE), 2022.
-
-## `07 // CERTIFICATIONS`
+## `06 // CERTIFICATIONS`
 
 | Certification | Issuer | Year |
 |---|---|---:|
+| [Foundations: Data, Data, Everywhere](https://www.coursera.org/account/accomplishments/verify/MYMCCGFKV82B) | Google | 2026 |
 | Introduction to Linux (LFS101x) | The Linux Foundation | 2026 |
+| [SQL: A Practical Introduction for Querying Databases](https://www.coursera.org/account/accomplishments/verify/KEVZOUOZ7ZDL) | IBM | 2025 |
+| Controllers Job Simulation | Goldman Sachs, on Forage | 2025 |
+| [Foundations of Project Management](https://www.coursera.org/account/accomplishments/verify/7SIKL3ML4SIV) | Google | 2025 |
 | Operating Systems | NPTEL (IIT) | 2025 |
 
-## `08 // CORE COMPETENCIES`
+## `07 // ACHIEVEMENTS`
 
-```yaml
-languages:
-  Python: advanced
-  SQL: advanced
-  Bash: advanced
-  C++: practiced
+- 🏆 **3rd place among 20 teams** at HACKOVERFLOW 5.0, National Institute of Technology Durgapur.
+- 🎓 **AIR 104** in the National Talent Search Examination (NTSE).
 
-backend:
-  - FastAPI
-  - REST APIs
-  - API integration
-  - JWT and RBAC authentication
-  - PostgreSQL
-  - Redis
-  - Data modeling
-
-data_engineering:
-  - ETL and web scraping
-  - Data cleaning
-  - Deduplication
-  - Validation
-  - Geocoding
-  - End-to-end reconciliation
-
-ai:
-  - Gemini and Ollama
-  - AI agents
-  - RAG
-  - Embeddings
-  - Claude, Cursor, Copilot
-
-devops:
-  - Git
-  - Docker
-  - GitHub Actions
-  - Render
-  - AWS
-  - Linux
-
-testing:
-  - Pytest
-  - Postman
-  - API testing
-  - Integration testing
-  - Regression testing
-  - Scale testing
-  - GDB
-  - Valgrind
-```
-
-## `09 // GITHUB SIGNAL`
+## `08 // GITHUB SIGNAL`
 
 <div align="center">
 
@@ -186,7 +108,7 @@ testing:
 
 </div>
 
-## `10 // CONTRIBUTION TRACE`
+## `09 // CONTRIBUTION TRACE`
 
 <div align="center">
 
