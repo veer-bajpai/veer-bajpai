@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090C10,100:1A2A33&height=210&section=header&text=VEER%20BAJPAI&fontSize=58&fontColor=67E8F9&animation=fadeIn&fontAlignY=38&desc=BACKEND%20ENGINEER%20%7C%20DATA%20PIPELINES%20%7C%20AI%20AGENTS&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090C10,100:1A2A33&height=210&section=header&text=VEER%20BAJPAI&fontSize=58&fontColor=67E8F9&animation=fadeIn&fontAlignY=38&desc=DATA%20ENGINEER%20%7C%20DATA%20PIPELINES%20%7C%20AI%20AGENTS&descAlignY=58&descSize=18" width="100%"/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/friday-agent.svg">
@@ -21,14 +21,14 @@
 
 ## `01 // ABOUT`
 
-Backend Engineer building Python data pipelines, REST APIs, and AI agents. At **BisViews**, I run a Python ETL and web scraping pipeline that ingests multi-source data, then cleans, deduplicates, validates, and geocodes it. At **Micro1 Inc.**, I built a FastAPI authentication service and a 523-test Pytest suite.
+Data Engineer building Python data pipelines, REST APIs, and AI agents. At **BisViews**, I run a Python ETL and web scraping pipeline that ingests multi-source data, then cleans, deduplicates, validates, and geocodes it. At **Micro1 Inc.**, I built a FastAPI authentication service and a 523-test Pytest suite.
 
 Strong in **Python, SQL, data modeling, Git, Docker, CI/CD, and testing**. I use LLM APIs and AI tools such as Claude, Cursor, Gemini, and Copilot daily, with Slack-based remote collaboration.
 
 ```text
 LOCATION  Chandigarh, India / Remote
-FOCUS     Backend systems  |  Data engineering  |  Applied AI
-STATUS    Open to Backend, Data Engineering, and AI Engineering roles
+FOCUS     Data engineering  |  Backend systems  |  Applied AI
+STATUS    Open to Data Engineering roles
 ```
 
 ## `02 // TOOLCHAIN`
