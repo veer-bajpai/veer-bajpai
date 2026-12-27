@@ -97,18 +97,7 @@ STATUS    Open to Data Engineer roles, remote or relocation
 - 🏆 **3rd place among 20 teams** at HACKOVERFLOW 5.0, National Institute of Technology Durgapur.
 - 🎓 **AIR 104** in the National Talent Search Examination (NTSE).
 
-## `08 // GITHUB SIGNAL`
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=veer-bajpai&show_icons=true&theme=radical&hide_border=true&bg_color=090C10&title_color=67E8F9&icon_color=22D3EE&text_color=C9D1D9&count_private=true" width="49%"/>
-<img src="https://streak-stats.demolab.com?user=veer-bajpai&theme=radical&hide_border=true&background=090C10&ring=22D3EE&fire=67E8F9&currStreakLabel=67E8F9" width="49%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=veer-bajpai&layout=compact&theme=radical&hide_border=true&bg_color=090C10&title_color=67E8F9&text_color=C9D1D9" width="50%"/>
-
-</div>
-
-## `09 // CONTRIBUTION TRACE`
+## `08 // CONTRIBUTION TRACE`
 
 <div align="center">
 
